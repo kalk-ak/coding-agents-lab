@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+uv.lock
+
+# Secrets: API keys live here and never in git
+.env
+
+# Loop output
+logs/
+
+# Worktrees that Claude Code makes inside the project with --worktree
+.claude/worktrees/

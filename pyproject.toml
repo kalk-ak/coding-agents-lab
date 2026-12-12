@@ -1,0 +1,13 @@
+[project]
+name = "clinic-lab"
+version = "0.1.0"
+description = "Practice project for the coding-agents course (teaching code, not for clinical use)"
+requires-python = ">=3.10"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
